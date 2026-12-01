@@ -1,4 +1,4 @@
-- name: app1-nvirginia
-  region: nvirginia
-  cluster: arn:aws:eks:us-east-1:178447804587:cluster/cwvj-nvirginia
-  namespace: app1-nvirginia-ns
+name: app1-nvirginia
+region: nvirginia
+cluster: arn:aws:eks:us-east-1:178447804587:cluster/cwvj-nvirginia
+namespace: app1-nvirginia-ns
