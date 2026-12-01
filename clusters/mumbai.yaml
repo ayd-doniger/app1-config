@@ -1,0 +1,5 @@
+- name: app1-mumbai
+  region: mumbai
+  cluster: in-cluster
+  namespace: app1-mumbai-ns
+
